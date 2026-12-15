@@ -31,7 +31,10 @@
       "Saeko Kisaragi",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 28,
+     "icon": "assets/mounts/28.webp",
+     "image": "assets/mounts/28-lg.webp"
     },
     {
      "name": "Gullfaxi",
@@ -61,7 +64,10 @@
       "Resar Garm",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 30,
+     "icon": "assets/mounts/30.webp",
+     "image": "assets/mounts/30-lg.webp"
     },
     {
      "name": "Xanthos",
@@ -90,7 +96,10 @@
       "Resar Garm",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 29,
+     "icon": "assets/mounts/29.webp",
+     "image": "assets/mounts/29-lg.webp"
     },
     {
      "name": "Markab",
@@ -116,7 +125,10 @@
       "Alina Ealasaid",
       "Saeko Kisaragi",
       "Resar Garm"
-     ]
+     ],
+     "id": 40,
+     "icon": "assets/mounts/40.webp",
+     "image": "assets/mounts/40-lg.webp"
     },
     {
      "name": "Enbarr",
@@ -144,7 +156,10 @@
       "Resar Garm",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 31,
+     "icon": "assets/mounts/31.webp",
+     "image": "assets/mounts/31-lg.webp"
     },
     {
      "name": "Boreas",
@@ -174,7 +189,10 @@
       "Saeko Kisaragi",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 43,
+     "icon": "assets/mounts/43.webp",
+     "image": "assets/mounts/43-lg.webp"
     },
     {
      "name": "Albtraum",
@@ -201,7 +219,10 @@
       "Saeko Kisaragi",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 22,
+     "icon": "assets/mounts/22.webp",
+     "image": "assets/mounts/22-lg.webp"
     },
     {
      "name": "Kirin",
@@ -225,7 +246,10 @@
       "Alina Ealasaid",
       "Saeko Kisaragi",
       "Resar Garm"
-     ]
+     ],
+     "id": 47,
+     "icon": "assets/mounts/47.webp",
+     "image": "assets/mounts/47-lg.webp"
     }
    ]
   },
@@ -258,7 +282,10 @@
       "Saeko Kisaragi",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 76,
+     "icon": "assets/mounts/76.webp",
+     "image": "assets/mounts/76-lg.webp"
     },
     {
      "name": "Weißlanner",
@@ -284,7 +311,10 @@
       "Saeko Kisaragi",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 75,
+     "icon": "assets/mounts/75.webp",
+     "image": "assets/mounts/75-lg.webp"
     },
     {
      "name": "Krieglanner",
@@ -307,7 +337,11 @@
       "Alina Ealasaid",
       "Saeko Kisaragi",
       "Resar Garm"
-     ]
+     ],
+     "id": 78,
+     "icon": "assets/mounts/78.webp",
+     "image": "assets/mounts/78-lg.webp",
+     "gameName": "Kriegslanner"
     },
     {
      "name": "Sophia-Lanner",
@@ -331,7 +365,10 @@
       "Alina Ealasaid",
       "Saeko Kisaragi",
       "Resar Garm"
-     ]
+     ],
+     "id": 98,
+     "icon": "assets/mounts/98.webp",
+     "image": "assets/mounts/98-lg.webp"
     },
     {
      "name": "Dämonen-Lanner",
@@ -358,7 +395,10 @@
       "Saeko Kisaragi",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 104,
+     "icon": "assets/mounts/104.webp",
+     "image": "assets/mounts/104-lg.webp"
     },
     {
      "name": "Rundlanner",
@@ -384,7 +424,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 77,
+     "icon": "assets/mounts/77.webp",
+     "image": "assets/mounts/77-lg.webp"
     },
     {
      "name": "Düsterlanner",
@@ -410,7 +453,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 90,
+     "icon": "assets/mounts/90.webp",
+     "image": "assets/mounts/90-lg.webp"
     },
     {
      "name": "Feuervogel",
@@ -432,7 +478,10 @@
       "Lilith Infernum",
       "Alina Ealasaid",
       "Resar Garm"
-     ]
+     ],
+     "id": 105,
+     "icon": "assets/mounts/105.webp",
+     "image": "assets/mounts/105-lg.webp"
     }
    ]
   },
@@ -468,7 +517,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 115,
+     "icon": "assets/mounts/115.webp",
+     "image": "assets/mounts/115-lg.webp"
     },
     {
      "name": "Verspielter Kamuy",
@@ -496,7 +548,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 116,
+     "icon": "assets/mounts/116.webp",
+     "image": "assets/mounts/116-lg.webp"
     },
     {
      "name": "Legendärer Kamuy",
@@ -522,7 +577,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 133,
+     "icon": "assets/mounts/133.webp",
+     "image": "assets/mounts/133-lg.webp"
     },
     {
      "name": "Glücklicher Kamuy",
@@ -546,7 +604,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 144,
+     "icon": "assets/mounts/144.webp",
+     "image": "assets/mounts/144-lg.webp"
     },
     {
      "name": "Lunarischer Kamuy",
@@ -572,7 +633,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 158,
+     "icon": "assets/mounts/158.webp",
+     "image": "assets/mounts/158-lg.webp"
     },
     {
      "name": "Feuriger Kamuy",
@@ -598,7 +662,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 172,
+     "icon": "assets/mounts/172.webp",
+     "image": "assets/mounts/172-lg.webp"
     },
     {
      "name": "Blauer Kamuy",
@@ -624,7 +691,10 @@
       "Resar Garm",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 182,
+     "icon": "assets/mounts/182.webp",
+     "image": "assets/mounts/182-lg.webp"
     },
     {
      "name": "Neunschwänziger Kamuy",
@@ -646,7 +716,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 181,
+     "icon": "assets/mounts/181.webp",
+     "image": "assets/mounts/181-lg.webp"
     },
     {
      "name": "Rathalos",
@@ -662,7 +735,10 @@
       "Nox Umbral",
       "Lilith Infernum",
       "Resar Garm"
-     ]
+     ],
+     "id": 161,
+     "icon": "assets/mounts/161.webp",
+     "image": "assets/mounts/161-lg.webp"
     }
    ]
   },
@@ -688,7 +764,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 189,
+     "icon": "assets/mounts/189.webp",
+     "image": "assets/mounts/189-lg.webp"
     },
     {
      "name": "Innozenz-Gwiber",
@@ -706,7 +785,10 @@
       "Yue Suzuki",
       "Lilith Infernum",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 192,
+     "icon": "assets/mounts/192.webp",
+     "image": "assets/mounts/192-lg.webp"
     },
     {
      "name": "Schatten-Gwiber",
@@ -726,7 +808,10 @@
       "Lilith Infernum",
       "Alina Ealasaid",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 205,
+     "icon": "assets/mounts/205.webp",
+     "image": "assets/mounts/205-lg.webp"
     },
     {
      "name": "Rubin-Gwiber",
@@ -747,7 +832,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 217,
+     "icon": "assets/mounts/217.webp",
+     "image": "assets/mounts/217-lg.webp"
     },
     {
      "name": "Gwiber des Lichts",
@@ -766,7 +854,10 @@
       "Lilith Infernum",
       "Alina Ealasaid",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 226,
+     "icon": "assets/mounts/226.webp",
+     "image": "assets/mounts/226-lg.webp"
     },
     {
      "name": "Smaragd-Gwiber",
@@ -785,7 +876,10 @@
       "Lilith Infernum",
       "Alina Ealasaid",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 238,
+     "icon": "assets/mounts/238.webp",
+     "image": "assets/mounts/238-lg.webp"
     },
     {
      "name": "Diamant-Gwiber",
@@ -802,7 +896,10 @@
       "Lilith Infernum",
       "Alina Ealasaid",
       "Resar Garm"
-     ]
+     ],
+     "id": 249,
+     "icon": "assets/mounts/249.webp",
+     "image": "assets/mounts/249-lg.webp"
     },
     {
      "name": "Mechamander",
@@ -816,7 +913,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Lilith Infernum"
-     ]
+     ],
+     "id": 245,
+     "icon": "assets/mounts/245.webp",
+     "image": "assets/mounts/245-lg.webp"
     }
    ]
   },
@@ -840,7 +940,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 261,
+     "icon": "assets/mounts/261.webp",
+     "image": "assets/mounts/261-lg.webp"
     },
     {
      "name": "Astral-Luchs",
@@ -858,7 +961,10 @@
       "Youra Jazz",
       "Lilith Infernum",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 262,
+     "icon": "assets/mounts/262.webp",
+     "image": "assets/mounts/262-lg.webp"
     },
     {
      "name": "Blaufeder-Luchs",
@@ -872,7 +978,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Lilith Infernum"
-     ]
+     ],
+     "id": 293,
+     "icon": "assets/mounts/293.webp",
+     "image": "assets/mounts/293-lg.webp"
     },
     {
      "name": "Sturmwind-Luchs",
@@ -885,7 +994,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Lilith Infernum"
-     ]
+     ],
+     "id": 306,
+     "icon": "assets/mounts/306.webp",
+     "image": "assets/mounts/306-lg.webp"
     },
     {
      "name": "Fegefeuer-Luchs",
@@ -898,7 +1010,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Uncle Iroh"
-     ]
+     ],
+     "id": 315,
+     "icon": "assets/mounts/315.webp",
+     "image": "assets/mounts/315-lg.webp"
     },
     {
      "name": "Dunkelheit-Luchs",
@@ -910,7 +1025,11 @@
       "Koritsu Shiota",
       "Riou Jazz",
       "Youra Jazz"
-     ]
+     ],
+     "id": 325,
+     "icon": "assets/mounts/325.webp",
+     "image": "assets/mounts/325-lg.webp",
+     "gameName": "Dunkelheits-Luchs"
     },
     {
      "name": "Mondtiefen-Luchs",
@@ -923,7 +1042,10 @@
       "Youra Jazz",
       "Uncle Iroh",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 332,
+     "icon": "assets/mounts/332.webp",
+     "image": "assets/mounts/332-lg.webp"
     },
     {
      "name": "Apokryph-Bahamut",
@@ -934,7 +1056,10 @@
       "Koritsu Shiota",
       "Riou Jazz",
       "Youra Jazz"
-     ]
+     ],
+     "id": 328,
+     "icon": "assets/mounts/328.webp",
+     "image": "assets/mounts/328-lg.webp"
     }
    ]
   },
@@ -957,7 +1082,10 @@
       "Nox Umbral",
       "Lilith Infernum",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 345,
+     "icon": "assets/mounts/345.webp",
+     "image": "assets/mounts/345-lg.webp"
     },
     {
      "name": "Flügel des Mutes",
@@ -976,7 +1104,10 @@
       "Fiene Feline",
       "Siresta Raingard",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 346,
+     "icon": "assets/mounts/346.webp",
+     "image": "assets/mounts/346-lg.webp"
     },
     {
      "name": "Flügel der Endlosigkeit",
@@ -989,7 +1120,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Nox Umbral"
-     ]
+     ],
+     "id": 363,
+     "icon": "assets/mounts/363.webp",
+     "image": "assets/mounts/363-lg.webp"
     },
     {
      "name": "Flügel der Ritterlichkeit",
@@ -999,7 +1133,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Nox Umbral"
-     ]
+     ],
+     "id": 389,
+     "icon": "assets/mounts/389.webp",
+     "image": "assets/mounts/389-lg.webp"
     },
     {
      "name": "Flügel des Todes",
@@ -1010,7 +1147,10 @@
       "Youra Jazz",
       "Nox Umbral",
       "Siresta Raingard"
-     ]
+     ],
+     "id": 407,
+     "icon": "assets/mounts/407.webp",
+     "image": "assets/mounts/407-lg.webp"
     },
     {
      "name": "Flügel des Nebels",
@@ -1022,7 +1162,10 @@
       "Riou Jazz",
       "Youra Jazz",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 422,
+     "icon": "assets/mounts/422.webp",
+     "image": "assets/mounts/422-lg.webp"
     },
     {
      "name": "Flügel des Nihilismus",
@@ -1030,7 +1173,10 @@
      "owners": [
       "Riou Jazz",
       "Youra Jazz"
-     ]
+     ],
+     "id": 444,
+     "icon": "assets/mounts/444.webp",
+     "image": "assets/mounts/444-lg.webp"
     },
     {
      "name": "Geflügelter Geist",
@@ -1038,14 +1184,21 @@
      "owners": [
       "Riou Jazz",
       "Youra Jazz"
-     ]
+     ],
+     "id": 420,
+     "icon": "assets/mounts/420.webp",
+     "image": "assets/mounts/420-lg.webp"
     },
     {
      "name": "Notfallwagen des Logistikteams",
      "source": "Bonus / Arkveld",
      "owners": [
       "Kami Shifuji"
-     ]
+     ],
+     "id": 399,
+     "icon": "assets/mounts/399.webp",
+     "image": "assets/mounts/399-lg.webp",
+     "gameName": "Notfellwagen des Logistikteams"
     }
    ]
   },
@@ -1076,7 +1229,10 @@
       "Kiryuu Zodiac",
       "Alina Ealasaid",
       "Resar Garm"
-     ]
+     ],
+     "id": 101,
+     "icon": "assets/mounts/101.webp",
+     "image": "assets/mounts/101-lg.webp"
     },
     {
      "name": "Gob - Stampfer",
@@ -1100,7 +1256,11 @@
       "Kiryuu Zodiac",
       "Uncle Iroh",
       "Resar Garm"
-     ]
+     ],
+     "id": 58,
+     "icon": "assets/mounts/58.webp",
+     "image": "assets/mounts/58-lg.webp",
+     "gameName": "Gob-Stampfer"
     },
     {
      "name": "Alte Roite",
@@ -1127,7 +1287,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 126,
+     "icon": "assets/mounts/126.webp",
+     "image": "assets/mounts/126-lg.webp"
     },
     {
      "name": "Luftwaffe",
@@ -1150,7 +1313,10 @@
       "Alina Ealasaid",
       "Resar Garm",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 156,
+     "icon": "assets/mounts/156.webp",
+     "image": "assets/mounts/156-lg.webp"
     },
     {
      "name": "Modell „O“",
@@ -1169,7 +1335,11 @@
       "Yue Suzuki",
       "Lilith Infernum",
       "Resar Garm"
-     ]
+     ],
+     "id": 173,
+     "icon": "assets/mounts/173.webp",
+     "image": "assets/mounts/173-lg.webp",
+     "gameName": "Modell O"
     },
     {
      "name": "Wüstengleiter",
@@ -1189,7 +1359,10 @@
       "Yue Suzuki",
       "Lilith Infernum",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 188,
+     "icon": "assets/mounts/188.webp",
+     "image": "assets/mounts/188-lg.webp"
     },
     {
      "name": "Ramuh",
@@ -1212,7 +1385,10 @@
       "Alina Ealasaid",
       "Brashka Schwarzfaust",
       "Nami Nanami"
-     ]
+     ],
+     "id": 219,
+     "icon": "assets/mounts/219.webp",
+     "image": "assets/mounts/219-lg.webp"
     },
     {
      "name": "Eden",
@@ -1234,7 +1410,10 @@
       "Uncle Iroh",
       "Alina Ealasaid",
       "Brashka Schwarzfaust"
-     ]
+     ],
+     "id": 234,
+     "icon": "assets/mounts/234.webp",
+     "image": "assets/mounts/234-lg.webp"
     },
     {
      "name": "Demi-Phönix",
@@ -1251,7 +1430,11 @@
       "Lilith Infernum",
       "Uncle Iroh",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 265,
+     "icon": "assets/mounts/265.webp",
+     "image": "assets/mounts/265-lg.webp",
+     "gameName": "Demi-Phoinix"
     },
     {
      "name": "Glutgeborene",
@@ -1261,14 +1444,20 @@
       "Koritsu Shiota",
       "Uncle Iroh",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 305,
+     "icon": "assets/mounts/305.webp",
+     "image": "assets/mounts/305-lg.webp"
     },
     {
      "name": "Megalo-Ambystoma",
      "source": "Pandæmonium – Anabaseios – Zwölfter Kreis (episch)",
      "owners": [
       "Kami Shifuji"
-     ]
+     ],
+     "id": 319,
+     "icon": "assets/mounts/319.webp",
+     "image": "assets/mounts/319-lg.webp"
     },
     {
      "name": "Monorad-S1",
@@ -1279,14 +1468,21 @@
       "Yue Suzuki",
       "Siresta Raingard",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 349,
+     "icon": "assets/mounts/349.webp",
+     "image": "assets/mounts/349-lg.webp",
+     "gameName": "Monorad S1"
     },
     {
      "name": "Luftraser C9",
      "source": "Das Arkadion – Schwergewicht – R4 (episch)",
      "owners": [
       "Yue Suzuki"
-     ]
+     ],
+     "id": 382,
+     "icon": "assets/mounts/382.webp",
+     "image": "assets/mounts/382-lg.webp"
     },
     {
      "name": "Lowrider T1RANN",
@@ -1294,7 +1490,10 @@
      "owners": [
       "Kami Shifuji",
       "Alina Ealasaid"
-     ]
+     ],
+     "id": 413,
+     "icon": "assets/mounts/413.webp",
+     "image": "assets/mounts/413-lg.webp"
     }
    ]
   }

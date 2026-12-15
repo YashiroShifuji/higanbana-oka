@@ -17,7 +17,9 @@ Reines HTML/CSS/JavaScript – kein Build-Schritt. Jede Änderung, die auf `main
 | `data/members.json` | Wird von `tools/update_mounts.py` aus der CSV erzeugt |
 | `data/mounts.json` | Schnappschuss der Google-Tabelle „The Higanbana Mount Liste“ |
 | `tools/update_mounts.py` | Aktualisiert `data/mounts.json` und `data/members.json` |
-| `assets/` | Wappen, Favicons (und später das Banner) |
+| `assets/` | Wappen, Favicons, Banner, `mounts/` (Mount-Bilder) |
+| `data/mount_images_overrides.json` | Manuelle Namens-Zuordnungen für Mount-Bilder |
+| `data/mount_images_cache.json` | Gefundene Mount-IDs (wird vom Skript gepflegt) |
 
 ## Mounts aktualisieren
 
@@ -31,6 +33,16 @@ git add data && git commit -m "Mounts aktualisiert" && git push
 Übernommen werden die Tabs ARR, Heavensward, Stormblood, Shadowbringers, Endwalker, Dawntrail und Savage Mounts.
 Spalten ohne Überschrift sowie die Tabs FATE, Evercold, Blau Magier und Sitzplätze werden übersprungen.
 Das Datum „Stand“ auf der Seite ist der Tag, an dem das Skript lief.
+
+## Mount-Bilder
+
+Jedes Mount bekommt automatisch sein Icon (`assets/mounts/<id>.webp`, 80×80) und, wenn vorhanden, ein großes Bild (`<id>-lg.webp`), das beim Antippen/Hovern im Tabellenkopf erscheint.
+`tools/update_mounts.py` sucht dazu den Namen aus der Tabelle **exakt** im deutschen Mount-Datenblatt des Spiels (XIVAPI); große Bilder kommen von FFXIV Collect.
+Gibt es keinen eindeutigen Treffer, zeigt die Seite einen Platzhalter ✿ – nie ein geratenes Bild. Das Skript listet solche Mounts am Ende auf.
+
+- Schreibt sich ein Mount in der Tabelle anders als im Spiel, in `data/mount_images_overrides.json` eintragen:
+  `"Name in der Tabelle": "Name im Spiel"`, `{"id": 123}` (feste Mount-ID) oder `null` (bewusst kein Bild).
+- `data/mount_images_cache.json` merkt sich die Zuordnungen; vorhandene Bilder werden nicht neu geladen.
 
 ## Mitglieder ändern
 

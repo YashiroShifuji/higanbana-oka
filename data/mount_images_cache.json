@@ -1,0 +1,386 @@
+{
+ "Aithon": {
+  "icon": "ui/icon/004000/004016_hr1.tex",
+  "id": 28,
+  "name_de": "Aithon",
+  "name_en": "Aithon"
+ },
+ "Albtraum": {
+  "icon": "ui/icon/004000/004012_hr1.tex",
+  "id": 22,
+  "name_de": "Albtraum",
+  "name_en": "Nightmare"
+ },
+ "Alte Roite": {
+  "icon": "ui/icon/004000/004094_hr1.tex",
+  "id": 126,
+  "name_de": "Alte Roite",
+  "name_en": "Alte Roite"
+ },
+ "Apokryph-Bahamut": {
+  "icon": "ui/icon/004000/004268_hr1.tex",
+  "id": 328,
+  "name_de": "Apokryph-Bahamut",
+  "name_en": "Apocryphal Bahamut"
+ },
+ "Arrhidaios": {
+  "icon": "ui/icon/004000/004073_hr1.tex",
+  "id": 101,
+  "name_de": "Arrhidaios",
+  "name_en": "Arrhidaeus"
+ },
+ "Astral-Luchs": {
+  "icon": "ui/icon/004000/004215_hr1.tex",
+  "id": 262,
+  "name_de": "Astral-Luchs",
+  "name_en": "Lynx of Divine Light"
+ },
+ "Blauer Kamuy": {
+  "icon": "ui/icon/004000/004142_hr1.tex",
+  "id": 182,
+  "name_de": "Blauer Kamuy",
+  "name_en": "Hallowed Kamuy"
+ },
+ "Blaufeder-Luchs": {
+  "icon": "ui/icon/004000/004233_hr1.tex",
+  "id": 293,
+  "name_de": "Blaufeder-Luchs",
+  "name_en": "Bluefeather Lynx"
+ },
+ "Boreas": {
+  "icon": "ui/icon/004000/004029_hr1.tex",
+  "id": 43,
+  "name_de": "Boreas",
+  "name_en": "Boreas"
+ },
+ "Demi-Phönix": {
+  "icon": "ui/icon/004000/004218_hr1.tex",
+  "id": 265,
+  "name_de": "Demi-Phoinix",
+  "name_en": "Demi-Phoinix"
+ },
+ "Diamant-Gwiber": {
+  "icon": "ui/icon/004000/004209_hr1.tex",
+  "id": 249,
+  "name_de": "Diamant-Gwiber",
+  "name_en": "Diamond Gwiber"
+ },
+ "Dunkelheit-Luchs": {
+  "icon": "ui/icon/004000/004263_hr1.tex",
+  "id": 325,
+  "name_de": "Dunkelheits-Luchs",
+  "name_en": "Lynx of Fallen Shadow"
+ },
+ "Dämonen-Lanner": {
+  "icon": "ui/icon/004000/004077_hr1.tex",
+  "id": 104,
+  "name_de": "Dämonen-Lanner",
+  "name_en": "Demonic Lanner"
+ },
+ "Düsterlanner": {
+  "icon": "ui/icon/004000/004065_hr1.tex",
+  "id": 90,
+  "name_de": "Düsterlanner",
+  "name_en": "Dark Lanner"
+ },
+ "Eden": {
+  "icon": "ui/icon/004000/004188_hr1.tex",
+  "id": 234,
+  "name_de": "Eden",
+  "name_en": "Eden"
+ },
+ "Enbarr": {
+  "icon": "ui/icon/004000/004019_hr1.tex",
+  "id": 31,
+  "name_de": "Enbarr",
+  "name_en": "Enbarr"
+ },
+ "Fegefeuer-Luchs": {
+  "icon": "ui/icon/004000/004252_hr1.tex",
+  "id": 315,
+  "name_de": "Fegefeuer-Luchs",
+  "name_en": "Lynx of Righteous Fire"
+ },
+ "Feuervogel": {
+  "icon": "ui/icon/004000/004078_hr1.tex",
+  "id": 105,
+  "name_de": "Feuervogel",
+  "name_en": "Firebird"
+ },
+ "Feuriger Kamuy": {
+  "icon": "ui/icon/004000/004130_hr1.tex",
+  "id": 172,
+  "name_de": "Feuriger Kamuy",
+  "name_en": "Euphonious Kamuy"
+ },
+ "Flügel der Endlosigkeit": {
+  "icon": "ui/icon/004000/004301_hr1.tex",
+  "id": 363,
+  "name_de": "Flügel der Endlosigkeit",
+  "name_en": "Wings of Eternity"
+ },
+ "Flügel der Katastrophe": {
+  "icon": "ui/icon/004000/004283_hr1.tex",
+  "id": 345,
+  "name_de": "Flügel der Katastrophe",
+  "name_en": "Wings of Ruin"
+ },
+ "Flügel der Ritterlichkeit": {
+  "icon": "ui/icon/004000/004314_hr1.tex",
+  "id": 389,
+  "name_de": "Flügel der Ritterlichkeit",
+  "name_en": "Wings of the Knighthood"
+ },
+ "Flügel des Mutes": {
+  "icon": "ui/icon/004000/004284_hr1.tex",
+  "id": 346,
+  "name_de": "Flügel des Mutes",
+  "name_en": "Wings of Resolve"
+ },
+ "Flügel des Nebels": {
+  "icon": "ui/icon/004000/004339_hr1.tex",
+  "id": 422,
+  "name_de": "Flügel des Nebels",
+  "name_en": "Wings of Mist"
+ },
+ "Flügel des Nihilismus": {
+  "icon": "ui/icon/004000/004356_hr1.tex",
+  "id": 444,
+  "name_de": "Flügel des Nihilismus",
+  "name_en": "Wings of Nihility"
+ },
+ "Flügel des Todes": {
+  "icon": "ui/icon/004000/004328_hr1.tex",
+  "id": 407,
+  "name_de": "Flügel des Todes",
+  "name_en": "Wings of Death"
+ },
+ "Geflügelter Geist": {
+  "icon": "ui/icon/004000/004346_hr1.tex",
+  "id": 420,
+  "name_de": "Geflügelter Geist",
+  "name_en": "Wings of Legacy"
+ },
+ "Gepflegter Kamuy": {
+  "icon": "ui/icon/004000/004087_hr1.tex",
+  "id": 115,
+  "name_de": "Gepflegter Kamuy",
+  "name_en": "Blissful Kamuy"
+ },
+ "Glutgeborene": {
+  "icon": "ui/icon/004000/004241_hr1.tex",
+  "id": 305,
+  "name_de": "Glutgeborene",
+  "name_en": "Sunforged"
+ },
+ "Glücklicher Kamuy": {
+  "icon": "ui/icon/004000/004110_hr1.tex",
+  "id": 144,
+  "name_de": "Glücklicher Kamuy",
+  "name_en": "Auspicious Kamuy"
+ },
+ "Gob - Stampfer": {
+  "icon": "ui/icon/004000/004042_hr1.tex",
+  "id": 58,
+  "name_de": "Gob-Stampfer",
+  "name_en": "Gobwalker"
+ },
+ "Gullfaxi": {
+  "icon": "ui/icon/004000/004018_hr1.tex",
+  "id": 30,
+  "name_de": "Gullfaxi",
+  "name_en": "Gullfaxi"
+ },
+ "Gwiber des Lichts": {
+  "icon": "ui/icon/004000/004181_hr1.tex",
+  "id": 226,
+  "name_de": "Gwiber des Lichts",
+  "name_en": "Gwiber of Light"
+ },
+ "Innozenz-Gwiber": {
+  "icon": "ui/icon/004000/004153_hr1.tex",
+  "id": 192,
+  "name_de": "Innozenz-Gwiber",
+  "name_en": "Innocent Gwiber"
+ },
+ "Kirin": {
+  "icon": "ui/icon/004000/004032_hr1.tex",
+  "id": 47,
+  "name_de": "Kirin",
+  "name_en": "Kirin"
+ },
+ "Krieglanner": {
+  "icon": "ui/icon/004000/004057_hr1.tex",
+  "id": 78,
+  "name_de": "Kriegslanner",
+  "name_en": "Warring Lanner"
+ },
+ "Legendärer Kamuy": {
+  "icon": "ui/icon/004000/004101_hr1.tex",
+  "id": 133,
+  "name_de": "Legendärer Kamuy",
+  "name_en": "Legendary Kamuy"
+ },
+ "Lowrider T1RANN": {
+  "icon": "ui/icon/004000/004334_hr1.tex",
+  "id": 413,
+  "name_de": "Lowrider T1RANN",
+  "name_en": "Lowrider T1RANT"
+ },
+ "Luftraser C9": {
+  "icon": "ui/icon/004000/004311_hr1.tex",
+  "id": 382,
+  "name_de": "Luftraser C9",
+  "name_en": "Air-wheeler C9"
+ },
+ "Luftwaffe": {
+  "icon": "ui/icon/004000/004117_hr1.tex",
+  "id": 156,
+  "name_de": "Luftwaffe",
+  "name_en": "Air Force"
+ },
+ "Lunarischer Kamuy": {
+  "icon": "ui/icon/004000/004127_hr1.tex",
+  "id": 158,
+  "name_de": "Lunarischer Kamuy",
+  "name_en": "Lunar Kamuy"
+ },
+ "Markab": {
+  "icon": "ui/icon/004000/004027_hr1.tex",
+  "id": 40,
+  "name_de": "Markab",
+  "name_en": "Markab"
+ },
+ "Mechamander": {
+  "icon": "ui/icon/004000/004199_hr1.tex",
+  "id": 245,
+  "name_de": "Mechamander",
+  "name_en": "Landerwaffe"
+ },
+ "Megalo-Ambystoma": {
+  "icon": "ui/icon/004000/004257_hr1.tex",
+  "id": 319,
+  "name_de": "Megalo-Ambystoma",
+  "name_en": "Megaloambystoma"
+ },
+ "Modell „O“": {
+  "icon": "ui/icon/004000/004131_hr1.tex",
+  "id": 173,
+  "name_de": "Modell O",
+  "name_en": "Model O"
+ },
+ "Mondtiefen-Luchs": {
+  "icon": "ui/icon/004000/004272_hr1.tex",
+  "id": 332,
+  "name_de": "Mondtiefen-Luchs",
+  "name_en": "Lynx of Abyssal Grief"
+ },
+ "Monorad-S1": {
+  "icon": "ui/icon/004000/004287_hr1.tex",
+  "id": 349,
+  "name_de": "Monorad S1",
+  "name_en": "Monowheel S1"
+ },
+ "Neunschwänziger Kamuy": {
+  "icon": "ui/icon/004000/004141_hr1.tex",
+  "id": 181,
+  "name_de": "Neunschwänziger Kamuy",
+  "name_en": "Kamuy of the Nine Tails"
+ },
+ "Notfallwagen des Logistikteams": {
+  "icon": "ui/icon/004000/004323_hr1.tex",
+  "id": 399,
+  "name_de": "Notfellwagen des Logistikteams",
+  "name_en": "Felyne Support Team Cart"
+ },
+ "Pixie-Gwiber": {
+  "icon": "ui/icon/004000/004148_hr1.tex",
+  "id": 189,
+  "name_de": "Pixie-Gwiber",
+  "name_en": "Fae Gwiber"
+ },
+ "Ramuh": {
+  "icon": "ui/icon/004000/004172_hr1.tex",
+  "id": 219,
+  "name_de": "Ramuh",
+  "name_en": "Ramuh"
+ },
+ "Rathalos": {
+  "icon": "ui/icon/004000/004125_hr1.tex",
+  "id": 161,
+  "name_de": "Rathalos",
+  "name_en": "Rathalos"
+ },
+ "Rotlanner": {
+  "icon": "ui/icon/004000/004055_hr1.tex",
+  "id": 76,
+  "name_de": "Rotlanner",
+  "name_en": "Rose Lanner"
+ },
+ "Rubin-Gwiber": {
+  "icon": "ui/icon/004000/004170_hr1.tex",
+  "id": 217,
+  "name_de": "Rubin-Gwiber",
+  "name_en": "Ruby Gwiber"
+ },
+ "Rundlanner": {
+  "icon": "ui/icon/004000/004056_hr1.tex",
+  "id": 77,
+  "name_de": "Rundlanner",
+  "name_en": "Round Lanner"
+ },
+ "Schatten-Gwiber": {
+  "icon": "ui/icon/004000/004163_hr1.tex",
+  "id": 205,
+  "name_de": "Schatten-Gwiber",
+  "name_en": "Shadow Gwiber"
+ },
+ "Smaragd-Gwiber": {
+  "icon": "ui/icon/004000/004192_hr1.tex",
+  "id": 238,
+  "name_de": "Smaragd-Gwiber",
+  "name_en": "Emerald Gwiber"
+ },
+ "Sophia-Lanner": {
+  "icon": "ui/icon/004000/004071_hr1.tex",
+  "id": 98,
+  "name_de": "Sophia-Lanner",
+  "name_en": "Sophic Lanner"
+ },
+ "Sturmwind-Luchs": {
+  "icon": "ui/icon/004000/004242_hr1.tex",
+  "id": 306,
+  "name_de": "Sturmwind-Luchs",
+  "name_en": "Lynx of Imperious Wind"
+ },
+ "Umbral-Luchs": {
+  "icon": "ui/icon/004000/004214_hr1.tex",
+  "id": 261,
+  "name_de": "Umbral-Luchs",
+  "name_en": "Lynx of Eternal Darkness"
+ },
+ "Verspielter Kamuy": {
+  "icon": "ui/icon/004000/004088_hr1.tex",
+  "id": 116,
+  "name_de": "Verspielter Kamuy",
+  "name_en": "Reveling Kamuy"
+ },
+ "Weißlanner": {
+  "icon": "ui/icon/004000/004054_hr1.tex",
+  "id": 75,
+  "name_de": "Weißlanner",
+  "name_en": "White Lanner"
+ },
+ "Wüstengleiter": {
+  "icon": "ui/icon/004000/004149_hr1.tex",
+  "id": 188,
+  "name_de": "Wüstengleiter",
+  "name_en": "Skyslipper"
+ },
+ "Xanthos": {
+  "icon": "ui/icon/004000/004017_hr1.tex",
+  "id": 29,
+  "name_de": "Xanthos",
+  "name_en": "Xanthos"
+ }
+}

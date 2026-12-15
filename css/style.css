@@ -301,3 +301,26 @@ a:hover{color:var(--pink-soft)}
 .hero.with-banner h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero.with-banner .slogan{max-width:720px;margin-left:auto;margin-right:auto}
 @media (max-width:640px){.hero.with-banner{padding:1.2rem 0 3.5rem}.hero-banner-img{border-radius:10px;margin-bottom:1.4rem}}
+
+
+/* ---------- Mount-Bilder ---------- */
+.matrix thead th.mcol{vertical-align:top}
+.mpic{display:block;width:48px;height:48px;margin:0 auto .45rem;padding:2px;border-radius:12px;border:1px solid rgba(244,167,196,.35);background:radial-gradient(circle at 50% 35%,rgba(224,40,60,.25),rgba(42,23,69,.6));box-shadow:0 0 14px -4px rgba(244,167,196,.45);cursor:zoom-in;transition:transform .2s,box-shadow .2s,border-color .2s}
+.mpic img{width:42px;height:42px;border-radius:9px;display:block}
+button.mpic:hover,button.mpic:focus-visible{transform:translateY(-2px) scale(1.06);border-color:var(--pink);box-shadow:0 0 18px -2px rgba(244,167,196,.7)}
+.mpic-none{display:flex;align-items:center;justify-content:center;color:rgba(244,167,196,.55);font-size:1.3rem;border-style:dashed;cursor:default;box-shadow:none}
+.mount-pop{position:fixed;z-index:60;width:230px;padding:1rem 1rem .9rem;border-radius:16px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(224,40,60,.28),rgba(21,12,36,.97) 65%);border:1px solid rgba(244,167,196,.4);box-shadow:0 20px 50px rgba(0,0,0,.65),0 0 40px -10px rgba(244,167,196,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.mount-pop[hidden]{display:none}
+.mount-pop img{width:200px;height:200px;object-fit:contain;margin:0 auto .4rem;display:block}
+.mount-pop p{margin:0}
+.mp-name{font:700 1.05rem var(--serif);color:var(--pink-soft)}
+.mp-game{font-size:.75rem;color:var(--muted)}
+.mp-src{font-size:.78rem;color:var(--muted);line-height:1.4;margin-top:.2rem!important}
+.mp-count{display:inline-block;margin-top:.5rem!important;font:700 .75rem var(--sans);color:var(--gold);padding:.1rem .55rem;border-radius:999px;background:rgba(232,199,138,.12)}
+@media (max-width:620px){
+  .matrix thead th.mcol{min-width:84px}
+  .mpic{width:42px;height:42px}
+  .mpic img{width:36px;height:36px}
+  .mount-pop{width:210px}
+  .mount-pop img{width:180px;height:180px}
+}

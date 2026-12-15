@@ -117,6 +117,60 @@
     });
   }
 
+
+  /* ---------- Mount-Bilder ---------- */
+  function mountPic(m) {
+    if (!m.icon) {
+      return el("span", { class: "mpic mpic-none", title: "Noch kein Bild", "aria-hidden": "true", text: "✿" });
+    }
+    var img = el("img", { src: m.icon, alt: m.name, width: "44", height: "44", loading: "lazy", decoding: "async" });
+    var btn = el("button", { type: "button", class: "mpic", "aria-label": "Bild von " + m.name + " vergrößern", "aria-haspopup": "dialog" }, [img]);
+    btn.addEventListener("click", function (e) { e.stopPropagation(); togglePop(m, btn); });
+    btn.addEventListener("mouseenter", function () { if (hoverCapable) openPop(m, btn); });
+    btn.addEventListener("mouseleave", function () { if (hoverCapable && !popPinned) closePop(); });
+    return btn;
+  }
+  var hoverCapable = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var pop = null, popFor = null, popPinned = false;
+  function ensurePop() {
+    if (pop) return pop;
+    pop = el("div", { class: "mount-pop", id: "mount-pop", role: "dialog", "aria-modal": "false", hidden: "" });
+    document.body.appendChild(pop);
+    document.addEventListener("click", function (e) { if (pop && !pop.hidden && !pop.contains(e.target)) closePop(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePop(true); });
+    window.addEventListener("resize", function () { closePop(); });
+    document.getElementById("matrix-wrap").addEventListener("scroll", function () { closePop(); }, { passive: true });
+    return pop;
+  }
+  function openPop(m, btn) {
+    ensurePop();
+    popFor = btn;
+    pop.textContent = "";
+    var total = members.length;
+    pop.setAttribute("aria-label", m.name);
+    pop.appendChild(el("img", { src: m.image || m.icon, alt: m.name, width: "200", height: "200", decoding: "async" }));
+    pop.appendChild(el("p", { class: "mp-name", text: m.name }));
+    if (m.gameName) pop.appendChild(el("p", { class: "mp-game", text: "im Spiel: " + m.gameName }));
+    if (m.source) pop.appendChild(el("p", { class: "mp-src", text: m.source }));
+    pop.appendChild(el("p", { class: "mp-count", text: m.owners.length + " von " + total + " haben es" }));
+    pop.hidden = false;
+    var r = btn.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+    var left = Math.min(Math.max(8, r.left + r.width / 2 - pw / 2), window.innerWidth - pw - 8);
+    var top = r.bottom + 10;
+    if (top + ph > window.innerHeight - 8) top = Math.max(8, r.top - ph - 10);
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+  }
+  function togglePop(m, btn) {
+    if (pop && !pop.hidden && popFor === btn && popPinned) { closePop(); return; }
+    openPop(m, btn); popPinned = true;
+  }
+  function closePop(refocus) {
+    if (!pop || pop.hidden) return;
+    pop.hidden = true; popPinned = false;
+    if (refocus && popFor) popFor.focus();
+  }
+
   /* ---------- Mount-Matrix ---------- */
   var state = { tab: 0, filter: "", missing: false };
   var mountData = null;
@@ -159,6 +213,7 @@
     var headRow = el("tr", null, [el("th", { class: "who", scope: "col", text: "Mitglied" })]);
     tab.mounts.forEach(function (m) {
       headRow.appendChild(el("th", { class: "mcol", scope: "col" }, [
+        mountPic(m),
         el("span", { class: "mname", text: m.name }),
         m.source ? el("span", { class: "msrc", text: m.source }) : null,
         el("span", { class: "mcount", title: m.owners.length + " von " + total + " Mitgliedern", text: m.owners.length + " / " + total })
