@@ -295,6 +295,73 @@
     });
   }
 
+  /* ---------- Reiter (FC-News | Der Rote Rabe | Die Tagebücher der Lalathekerin) ---------- */
+  var TABS = ["news", "rabe", "tagebuch"];
+  var currentTab = null;
+  function tabFromHash() {
+    var h = (location.hash || "").slice(1);
+    if (TABS.indexOf(h) >= 0) return h;
+    // Sprungmarken innerhalb eines Bereichs, z. B. #rabe-ausgabe-05 oder #tagebuch-kapitel-01
+    for (var i = 0; i < TABS.length; i++) if (h.indexOf(TABS[i] + "-") === 0) return TABS[i];
+    return null;
+  }
+  function jumpInstant(top) {
+    // ohne Scroll-Animation, auch wenn html { scroll-behavior: smooth } gesetzt ist
+    try { window.scrollTo({ top: top, left: 0, behavior: "instant" }); } catch (e) { window.scrollTo(0, top); }
+  }
+  function selectTab(name, opts) {
+    opts = opts || {};
+    if (TABS.indexOf(name) < 0) name = "news";
+    TABS.forEach(function (t) {
+      var on = t === name;
+      var tab = document.getElementById("tab-" + t);
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(t).hidden = !on;
+    });
+    currentTab = name;
+    if (opts.hash !== false && location.hash !== "#" + name) {
+      try { history.replaceState(null, "", location.pathname + location.search + "#" + name); } catch (e) { /* ignore */ }
+    }
+    if (opts.anchor) {
+      var el2 = document.getElementById(opts.anchor);
+      if (el2) { jumpInstant(el2.getBoundingClientRect().top + window.scrollY - (document.querySelector(".nav").offsetHeight + 12)); return; }
+    }
+    // Reiterwechsel scrollt nicht (kein Sprung)
+  }
+  document.querySelectorAll(".news-tab").forEach(function (tab) {
+    tab.addEventListener("click", function () { selectTab(tab.getAttribute("data-tab")); });
+    // Kein Fokus per Maus/Tipp -> der Browser scrollt den Reiter nicht in den sichtbaren Bereich (Seite springt nicht)
+    tab.addEventListener("mousedown", function (e) { e.preventDefault(); });
+  });
+  document.querySelector(".news-tabs").addEventListener("keydown", function (e) {
+    var i = TABS.indexOf(currentTab), j = null;
+    if (e.key === "ArrowRight") j = (i + 1) % TABS.length;
+    else if (e.key === "ArrowLeft") j = (i - 1 + TABS.length) % TABS.length;
+    else if (e.key === "Home") j = 0;
+    else if (e.key === "End") j = TABS.length - 1;
+    if (j === null) return;
+    e.preventDefault();
+    selectTab(TABS[j]);
+    document.getElementById("tab-" + TABS[j]).focus();
+  });
+  // Links oben in der Leiste (FC-News, Der Rote Rabe, Tagebücher) schalten die Reiter um
+  document.querySelectorAll('.nav-links a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var t = a.getAttribute("href").slice(1);
+      if (TABS.indexOf(t) < 0 || document.getElementById("content").hidden) return;
+      e.preventDefault();
+      selectTab(t);
+    });
+  });
+  window.addEventListener("hashchange", function () {
+    if (document.getElementById("content").hidden) return;
+    var t = tabFromHash();
+    if (!t) return;
+    var h = location.hash.slice(1);
+    selectTab(t, { hash: false, anchor: h !== t ? h : null });
+  });
+
   function showContent(data) {
     document.getElementById("gate").hidden = true;
     document.getElementById("content").hidden = false;
@@ -303,8 +370,10 @@
     renderNews(data.news);
     renderRabe(data.rabe);
     renderTagebuch(data.tagebuch);
-    var target = location.hash && document.getElementById(location.hash.slice(1));
-    if (target) setTimeout(function () { target.scrollIntoView(); }, 50); else window.scrollTo(0, 0);
+    var h = location.hash.slice(1);
+    var t = tabFromHash() || "news";
+    selectTab(t, { hash: false, anchor: h && h !== t && document.getElementById(h) ? h : null });
+    if (!(h && h !== t && document.getElementById(h))) jumpInstant(0);
   }
 
   /* ---------- Großansicht mit Weiter/Zurück ---------- */

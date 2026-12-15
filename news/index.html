@@ -62,7 +62,15 @@
 
   <!-- ============ Inhalte (nach dem Entsperren) ============ -->
   <div id="content" hidden>
-    <section class="section news-section" id="news" aria-labelledby="news-title">
+    <!-- ============ Reiter: FC-News | Der Rote Rabe | Die Tagebücher der Lalathekerin ============ -->
+    <div class="wrap news-tabs-wrap">
+      <div class="news-tabs" role="tablist" aria-label="Bereiche der News-Seite">
+        <button type="button" class="news-tab" role="tab" id="tab-news" aria-controls="news" aria-selected="true" data-tab="news">FC-News</button>
+        <button type="button" class="news-tab" role="tab" id="tab-rabe" aria-controls="rabe" aria-selected="false" tabindex="-1" data-tab="rabe">Der Rote Rabe</button>
+        <button type="button" class="news-tab" role="tab" id="tab-tagebuch" aria-label="Die Tagebücher der Lalathekerin" aria-controls="tagebuch" aria-selected="false" tabindex="-1" data-tab="tagebuch"><span class="tab-long">Die Tagebücher der Lalathekerin</span><span class="tab-short">Tagebücher</span></button>
+      </div>
+    </div>
+    <section class="section news-section" id="news" role="tabpanel" aria-labelledby="tab-news" tabindex="0">
       <div class="wrap">
         <p class="kicker">グリダニア・トゥデイ</p>
         <h2 id="news-title">FC-News</h2>
@@ -70,7 +78,7 @@
         <div class="posts" id="news-posts"></div>
       </div>
     </section>
-    <section class="section section-alt rabe-section" id="rabe" aria-labelledby="rabe-title">
+    <section class="section section-alt rabe-section" id="rabe" role="tabpanel" aria-labelledby="tab-rabe" tabindex="0" hidden>
       <div class="wrap">
         <p class="kicker">赤い鴉</p>
         <h2 id="rabe-title">Der Rote Rabe</h2>
@@ -78,7 +86,7 @@
         <div class="posts posts-rabe" id="rabe-posts"></div>
       </div>
     </section>
-    <section class="section tagebuch-section" id="tagebuch" aria-labelledby="tagebuch-title">
+    <section class="section tagebuch-section" id="tagebuch" role="tabpanel" aria-labelledby="tab-tagebuch" tabindex="0" hidden>
       <div class="wrap">
         <p class="kicker">ララテーケリンの日記</p>
         <h2 id="tagebuch-title">Die Tagebücher der Lalathekerin</h2>
