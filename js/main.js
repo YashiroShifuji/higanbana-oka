@@ -131,7 +131,7 @@
     return btn;
   }
   var hoverCapable = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  var pop = null, popFor = null, popPinned = false;
+  var pop = null, popFor = null, popPinned = false, popOpenedAt = 0;
   function ensurePop() {
     if (pop) return pop;
     pop = el("div", { class: "mount-pop", id: "mount-pop", role: "dialog", "aria-modal": "false", hidden: "" });
@@ -139,7 +139,7 @@
     document.addEventListener("click", function (e) { if (pop && !pop.hidden && !pop.contains(e.target)) closePop(); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePop(true); });
     window.addEventListener("resize", function () { closePop(); });
-    document.getElementById("matrix-wrap").addEventListener("scroll", function () { closePop(); }, { passive: true });
+    document.getElementById("matrix-wrap").addEventListener("scroll", function () { if (Date.now() - popOpenedAt > 400) closePop(); }, { passive: true });
     return pop;
   }
   function openPop(m, btn) {
@@ -154,6 +154,7 @@
     if (m.source) pop.appendChild(el("p", { class: "mp-src", text: m.source }));
     pop.appendChild(el("p", { class: "mp-count", text: m.owners.length + " von " + total + " haben es" }));
     pop.hidden = false;
+    popOpenedAt = Date.now();
     var r = btn.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
     var left = Math.min(Math.max(8, r.left + r.width / 2 - pw / 2), window.innerWidth - pw - 8);
     var top = r.bottom + 10;
