@@ -1,2 +1,17 @@
 screens/
 __pycache__/
+
+# ---- Schutz der PIN-Seite: Klartext-Quellen NIE ins Repo ----
+news-src/
+higanbana-news-src/
+news/src/
+news/**/*.jpg
+news/**/*.jpeg
+news/**/*.png
+news/**/*.webp
+news/**/*.gif
+news/**/*.mp4
+news/**/*.webm
+news/**/*.json
+.env
+*.pin

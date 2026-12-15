@@ -20,6 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Yuji+Syuku&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/news.css">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -33,6 +34,7 @@
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
     <nav id="nav-links" class="nav-links" aria-label="Hauptnavigation">
+      <a href="#neuigkeiten">News</a>
       <a href="#ueber-uns">Über uns</a>
       <a href="#werte">Werte</a>
       <a href="#angebot">Was wir bieten</a>
@@ -69,6 +71,29 @@
     </div>
   </div>
   <a class="scroll-hint" href="#ueber-uns" aria-label="Weiter nach unten"><span></span></a>
+</section>
+
+<!-- ===================== NEUIGKEITEN ===================== -->
+<section class="section" id="neuigkeiten" aria-labelledby="neu-title">
+  <div class="wrap">
+    <p class="kicker">お知らせ</p>
+    <h2 id="neu-title">Neuigkeiten</h2>
+    <p class="section-intro">Updates aus der Gilde und das Archiv unserer Gildenzeitung – nur für Mitglieder, mit der PIN der FC.</p>
+    <div class="news-cards">
+      <a class="news-card news-card-news" href="news/#news" data-glyph="報">
+        <span class="nc-label">Gridania Today</span>
+        <h3 class="nc-title">FC-News</h3>
+        <p class="nc-text">Aktuelle Updates, Events der Woche und Ankündigungen – präsentiert von Yashiro aus dem Nachrichtenstudio.</p>
+        <span class="nc-go">Zu den News → <span class="lock">🔒 PIN</span></span>
+      </a>
+      <a class="news-card news-card-rabe" href="news/#rabe" data-glyph="鴉">
+        <span class="nc-label">Archiv</span>
+        <h3 class="nc-title">Der Rote Rabe</h3>
+        <p class="nc-text">„Die wahrhaftigste Stimme Ul'dahs und der Higanbanas“ – alle Ausgaben unserer Gildenzeitung zum Nachlesen.</p>
+        <span class="nc-go">Zum Archiv → <span class="lock">🔒 PIN</span></span>
+      </a>
+    </div>
+  </div>
 </section>
 
 <!-- ===================== ÜBER UNS ===================== -->

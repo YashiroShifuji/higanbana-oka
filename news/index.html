@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FC-News &amp; Der Rote Rabe – The Higanbana «Oka»</title>
+<meta name="description" content="Neuigkeiten und das Archiv der Gildenzeitung „Der Rote Rabe“ – nur für Mitglieder der FC The Higanbana «Oka».">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120a1f">
+<meta property="og:title" content="FC-News &amp; Der Rote Rabe – The Higanbana «Oka»">
+<meta property="og:description" content="Nur für Mitglieder der FC.">
+<meta property="og:image" content="https://yashiroshifuji.github.io/higanbana-oka/assets/crest.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Yuji+Syuku&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/news.css">
+</head>
+<body class="news-page">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="../" aria-label="Zur Startseite">
+      <img src="../assets/crest.png" alt="" width="36" height="36">
+      <span>Higanbana <em>«Oka»</em></span>
+    </a>
+    <nav class="nav-links nav-links-static" aria-label="News-Navigation">
+      <a href="#news" data-unlocked-only hidden>FC-News</a>
+      <a href="#rabe" data-unlocked-only hidden>Der Rote Rabe</a>
+      <button type="button" class="nav-lock" id="lock-btn" data-unlocked-only hidden>Sperren</button>
+      <a href="../">← Startseite</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ PIN-Abfrage ============ -->
+  <section class="gate" id="gate" aria-labelledby="gate-title">
+    <div class="gate-card" id="gate-card">
+      <img src="../assets/crest.png" alt="" width="84" height="84" class="gate-crest">
+      <p class="kicker">会員専用</p>
+      <h1 id="gate-title">Nur für Mitglieder</h1>
+      <p class="gate-text">Hier findest du die FC-News und das Archiv vom Roten Raben. Gib die PIN der Gilde ein.</p>
+      <form id="pin-form" autocomplete="off" novalidate>
+        <fieldset class="pin-boxes" id="pin-boxes">
+          <legend class="sr-only">Vierstellige PIN</legend>
+          <input class="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="PIN Ziffer 1" autocomplete="off">
+          <input class="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="PIN Ziffer 2" autocomplete="off">
+          <input class="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="PIN Ziffer 3" autocomplete="off">
+          <input class="pin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" aria-label="PIN Ziffer 4" autocomplete="off">
+        </fieldset>
+        <button type="submit" class="btn btn-primary gate-btn" id="pin-submit">Öffnen</button>
+      </form>
+      <p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
+      <p class="gate-hint">PIN vergessen? Frag einfach die Gildenleitung.</p>
+    </div>
+  </section>
+
+  <!-- ============ Inhalte (nach dem Entsperren) ============ -->
+  <div id="content" hidden>
+    <section class="section news-section" id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <p class="kicker">グリダニア・トゥデイ</p>
+        <h2 id="news-title">FC-News</h2>
+        <p class="section-intro">Aktuelles aus der Gilde – präsentiert von Yashiro aus dem Gridania-Today-Studio.</p>
+        <div class="posts" id="news-posts"></div>
+      </div>
+    </section>
+    <section class="section section-alt rabe-section" id="rabe" aria-labelledby="rabe-title">
+      <div class="wrap">
+        <p class="kicker">赤い鴉</p>
+        <h2 id="rabe-title">Der Rote Rabe</h2>
+        <p class="section-intro">„Die wahrhaftigste Stimme Ul'dahs und der Higanbanas“ – das Archiv unserer Gildenzeitung. Der Rote Rabe erscheint nicht mehr, seine Ausgaben bleiben hier zum Nachlesen.</p>
+        <div class="posts posts-rabe" id="rabe-posts"></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht" hidden>
+  <div class="lb-bar">
+    <span class="lb-title" id="lb-title"></span>
+    <button type="button" class="lb-btn" id="lb-zoom" aria-pressed="false">Zoom</button>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Schließen">✕</button>
+  </div>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" alt=""></div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>FINAL FANTASY XIV © SQUARE ENIX CO., LTD.</p>
+    <p>Fan-Seite der FC The Higanbana «Oka», nicht offiziell mit Square Enix verbunden.</p>
+  </div>
+</footer>
+<script src="news.js"></script>
+</body>
+</html>

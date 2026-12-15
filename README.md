@@ -44,6 +44,66 @@ Gibt es keinen eindeutigen Treffer, zeigt die Seite einen Platzhalter ✿ – ni
   `"Name in der Tabelle": "Name im Spiel"`, `{"id": 123}` (feste Mount-ID) oder `null` (bewusst kein Bild).
 - `data/mount_images_cache.json` merkt sich die Zuordnungen; vorhandene Bilder werden nicht neu geladen.
 
+## Neuigkeiten: FC-News & Der Rote Rabe (PIN-geschützt)
+
+Die Seite \`news/\` zeigt ihre Inhalte erst nach Eingabe der 4-stelligen FC-PIN. Weil GitHub Pages statisch und das Repo
+öffentlich ist, liegen im Repo **nur verschlüsselte Dateien**:
+
+| Pfad | Inhalt |
+|---|---|
+| \`news/index.html\`, \`news/news.js\`, \`css/news.css\` | PIN-Abfrage, Entschlüsselung im Browser (WebCrypto) und Darstellung |
+| \`news/data/content.enc\` | verschlüsselte Beitragsliste (Salt, IV, Chiffrat) |
+| \`news/data/m/*.bin\` | verschlüsselte Bilder/Videos |
+| \`tools/build_news.py\` | baut die verschlüsselten Dateien aus den Klartext-Quellen |
+
+Verfahren: Schlüssel = PBKDF2-SHA256(PIN, zufälliger Salt, 1 000 000 Runden), Verschlüsselung = AES-256-GCM.
+Die vielen Runden machen jeden PIN-Versuch langsam. Trotzdem gilt: 4 Ziffern sind kein Tresor – nichts wirklich Privates hochladen.
+Nach dem Entsperren merkt sich der Browser den Schlüssel nur für diesen Tab (sessionStorage); „Sperren“ löscht ihn.
+
+### Neuen Beitrag hinzufügen
+
+Die Klartext-Quellen liegen **außerhalb des Repos** in \`../higanbana-news-src/\` (anderer Ort: \`NEWS_SRC=/pfad\`).
+Bilder/Videos dort ablegen und \`content.json\` ergänzen – neue News **oben** in \`news\` eintragen (der erste Eintrag gilt als „Neueste“):
+
+\`\`\`json
+{
+  "news": [
+    {
+      "id": "update-2026-12-22",
+      "title": "Titel des Beitrags",
+      "date": "2026-12-22",
+      "text": "Kurzer Text unter dem Bild/Video.",
+      "media": [
+        { "type": "image",   "file": "bild.jpg",  "alt": "Beschreibung des Bildes" },
+        { "type": "video",   "file": "update.mp4", "poster": "vorschau.jpg" },
+        { "type": "youtube", "id": "dQw4w9WgXcQ", "title": "Update-Video" }
+      ]
+    }
+  ],
+  "rabe": [
+    { "id": "ausgabe-02", "title": "Ausgabe 02", "subtitle": "Datum in Eorzea", "text": "…",
+      "media": [ { "type": "image", "file": "roter-rabe-ausgabe-02.jpg", "alt": "…" } ] }
+  ]
+}
+\`\`\`
+
+- \`date\` ist optional (Format JJJJ-MM-TT); ohne Datum wird keins angezeigt.
+- \`image\`: wird verkleinert (max. 2000 px), als WebP verschlüsselt; Klick öffnet die Großansicht mit Zoom.
+- \`video\`: eigene Videodatei (mp4/webm), wird komplett verschlüsselt – kurz halten (GitHub erlaubt max. 100 MB pro Datei, besser < 25 MB).
+- \`youtube\`: Video auf YouTube **„nicht gelistet“** hochladen; nur die ID steht (verschlüsselt) in der Liste.
+  Hinweis: Wer den YouTube-Link kennt, kann das Video auch ohne PIN ansehen.
+
+Danach bauen und veröffentlichen (die PIN kommt aus der Umgebungsvariable, nie in eine Datei schreiben):
+
+\`\`\`bash
+FC_NEWS_PIN=…  python3 tools/build_news.py
+git add news && git commit -m "Neue FC-News" && git push
+\`\`\`
+
+Bleibt die PIN gleich, behalten unveränderte Bilder ihre Dateinamen (kein unnötiger Upload). Wird die PIN geändert,
+einfach mit der neuen PIN bauen – alles wird neu verschlüsselt, alte Dateien werden entfernt.
+Die \`.gitignore\` blockt Bild-/Video-/JSON-Dateien unter \`news/\`, damit nie versehentlich Klartext im Repo landet.
+
 ## Mitglieder ändern
 
 `data/members.csv` bearbeiten (Reihenfolge der Ränge: Shinzui, Kensei, Tsukikage, Hanabira, Wakaba, Yokai, Yurei) und danach
