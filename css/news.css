@@ -74,7 +74,7 @@ body.lb-open{overflow:hidden}
 
 
 /* ===== Startseite: Neuigkeiten-Karten ===== */
-.news-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.news-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
 .news-card{position:relative;display:flex;flex-direction:column;gap:.5rem;padding:2.2rem 2rem 1.9rem;border-radius:22px;text-decoration:none;color:var(--text);overflow:hidden;
   border:1px solid var(--line);background:rgba(21,12,36,.85);transition:transform .3s,box-shadow .3s,border-color .3s;isolation:isolate}
 .news-card::before{content:attr(data-glyph);position:absolute;right:-.05em;bottom:-.2em;z-index:-1;font:400 8rem/1 var(--display);opacity:.1;pointer-events:none}
@@ -92,6 +92,11 @@ body.lb-open{overflow:hidden}
 .nc-text{color:var(--muted);margin:0}
 .nc-go{margin-top:.8rem;display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.92rem;color:var(--pink-soft)}
 .nc-go .lock{font-size:.9rem;padding:.12rem .55rem;border-radius:999px;border:1px solid rgba(232,199,138,.4);color:var(--gold);font-weight:500}
+@media (max-width:980px){ .news-cards{grid-template-columns:1fr} }
+.news-card-tagebuch{border-top:3px solid var(--gold);background:radial-gradient(circle at 100% 0,rgba(232,199,138,.18),transparent 60%),rgba(21,12,36,.85)}
+.news-card-tagebuch::before{color:var(--gold)}
+.news-card-tagebuch:hover,.news-card-tagebuch:focus-visible{box-shadow:0 24px 50px -24px rgba(232,199,138,.55);border-color:rgba(232,199,138,.5)}
+.news-card-tagebuch .nc-title{color:#f1d9a6}
 @media (max-width:760px){ .news-cards{grid-template-columns:1fr} .news-card{padding:1.8rem 1.4rem 1.6rem} .nc-title{font-size:1.8rem} }
 
 
