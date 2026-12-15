@@ -267,7 +267,11 @@
   if (!brand) return;
   brand.addEventListener("click", function (e) {
     e.preventDefault();
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    var root = document.documentElement;
+    root.style.scrollBehavior = "auto";
+    root.scrollTop = 0; document.body.scrollTop = 0;
+    try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); } catch (err) { window.scrollTo(0, 0); }
+    setTimeout(function () { root.style.scrollBehavior = ""; }, 100);
     if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
   });
 })();
