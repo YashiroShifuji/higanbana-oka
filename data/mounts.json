@@ -1,0 +1,1302 @@
+{
+ "sheet": "https://docs.google.com/spreadsheets/d/1g3k_oOTAO7E619G4ygbTmDAFcywBG2Sx0h87qY8f86o/edit",
+ "updated": "2026-12-15",
+ "memberCount": 38,
+ "tabs": [
+  {
+   "id": "ARR",
+   "title": "A Realm Reborn",
+   "mounts": [
+    {
+     "name": "Aithon",
+     "source": "Ifrit",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Gullfaxi",
+     "source": "Titan",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Xanthos",
+     "source": "Garuda",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Markab",
+     "source": "Ramuh",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Enbarr",
+     "source": "Leviathan",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Boreas",
+     "source": "Shiva",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Albtraum",
+     "source": "Ifrit, Titan oder Garuda",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Kirin",
+     "source": "Quest",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Yue Suzuki",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "HW",
+   "title": "Heavensward",
+   "mounts": [
+    {
+     "name": "Rotlanner",
+     "source": "Ravana",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Weißlanner",
+     "source": "Bismarck",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Krieglanner",
+     "source": "Sephirot",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Sophia-Lanner",
+     "source": "Sophia",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Dämonen-Lanner",
+     "source": "Zurvan",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Saeko Kisaragi",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Rundlanner",
+     "source": "Das Heldenlied von Thordans Fall",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Düsterlanner",
+     "source": "Das Lied von Nidhoggs letztem Ruf",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Feuervogel",
+     "source": "Quest",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Resar Garm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SB",
+   "title": "Stormblood",
+   "mounts": [
+    {
+     "name": "Gepflegter Kamuy",
+     "source": "Lakshmi",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Fiene Feline",
+      "Yue Suzuki",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Kiryuu Zodiac",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Verspielter Kamuy",
+     "source": "Susano",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Legendärer Kamuy",
+     "source": "Das Heldenlied von Shinryu",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Yue Suzuki",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Glücklicher Kamuy",
+     "source": "Seelensturm: Byakko",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Lunarischer Kamuy",
+     "source": "Tsukuyomi",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Feuriger Kamuy",
+     "source": "Seelensturm: Suzaku",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "D'inora Jamira",
+      "Yue Suzuki",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Blauer Kamuy",
+     "source": "Seelensturm: Seiryu",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Yue Suzuki",
+      "Jorden Terin",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Neunschwänziger Kamuy",
+     "source": "Quest",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Rathalos",
+     "source": "Bonus / Jagd auf Rathalos (schwer)",
+     "owners": [
+      "Sorek Shadic",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Lilith Infernum",
+      "Resar Garm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ShB",
+   "title": "Shadowbringers",
+   "mounts": [
+    {
+     "name": "Pixie-Gwiber",
+     "source": "Titania",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Innozenz-Gwiber",
+     "source": "Innozenz",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Schatten-Gwiber",
+     "source": "Letzte Läuterung – Hades",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Fiene Feline",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Rubin-Gwiber",
+     "source": "Rubinfeuer – Trauma",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Gwiber des Lichts",
+     "source": "Krieger des Lichts (extrem)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Fiene Feline",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Smaragd-Gwiber",
+     "source": "Smaragdsturm – Trauma",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Diamant-Gwiber",
+     "source": "Diamantblitz – Trauma",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Mechamander",
+     "source": "Quest",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Lilith Infernum"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EW",
+   "title": "Endwalker",
+   "mounts": [
+    {
+     "name": "Umbral-Luchs",
+     "source": "Zodiark",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Astral-Luchs",
+     "source": "Hydaelyn",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Tebe Funkenflug",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Lilith Infernum",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Blaufeder-Luchs",
+     "source": "Endsängerin",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Lilith Infernum"
+     ]
+    },
+    {
+     "name": "Sturmwind-Luchs",
+     "source": "Barbarizia",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Lilith Infernum"
+     ]
+    },
+    {
+     "name": "Fegefeuer-Luchs",
+     "source": "Rubicante",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Uncle Iroh"
+     ]
+    },
+    {
+     "name": "Dunkelheit-Luchs",
+     "source": "Golbez",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz"
+     ]
+    },
+    {
+     "name": "Mondtiefen-Luchs",
+     "source": "Zeromus",
+     "owners": [
+      "Sorek Shadic",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Uncle Iroh",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Apokryph-Bahamut",
+     "source": "Quest",
+     "owners": [
+      "Sorek Shadic",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "DT",
+   "title": "Dawntrail",
+   "mounts": [
+    {
+     "name": "Flügel der Katastrophe",
+     "source": "Valligarmanda",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Lilith Infernum",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Flügel des Mutes",
+     "source": "Zoraal Ja",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Fiene Feline",
+      "Siresta Raingard",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Flügel der Endlosigkeit",
+     "source": "Ewige Königin",
+     "owners": [
+      "Sorek Shadic",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral"
+     ]
+    },
+    {
+     "name": "Flügel der Ritterlichkeit",
+     "source": "Zelenia",
+     "owners": [
+      "Kami Shifuji",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral"
+     ]
+    },
+    {
+     "name": "Flügel des Todes",
+     "source": "Das Ewige Dunkel",
+     "owners": [
+      "Kami Shifuji",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Siresta Raingard"
+     ]
+    },
+    {
+     "name": "Flügel des Nebels",
+     "source": "Doomtrain",
+     "owners": [
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Flügel des Nihilismus",
+     "source": "Enouo",
+     "owners": [
+      "Riou Jazz",
+      "Youra Jazz"
+     ]
+    },
+    {
+     "name": "Geflügelter Geist",
+     "source": "Quest",
+     "owners": [
+      "Riou Jazz",
+      "Youra Jazz"
+     ]
+    },
+    {
+     "name": "Notfallwagen des Logistikteams",
+     "source": "Bonus / Arkveld",
+     "owners": [
+      "Kami Shifuji"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Savage",
+   "title": "Savage",
+   "mounts": [
+    {
+     "name": "Arrhidaios",
+     "source": "Alexander - Seele des Schöpfers (episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Fiene Feline",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Kiryuu Zodiac",
+      "Alina Ealasaid",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Gob - Stampfer",
+     "source": "Alexander - Last Des Vaters",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Fiene Feline",
+      "Lilith Infernum",
+      "Kiryuu Zodiac",
+      "Uncle Iroh",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Alte Roite",
+     "source": "Omega - Deltametrie 4.0 (episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Kiryuu Zodiac",
+      "Uncle Iroh",
+      "Siresta Raingard",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Luftwaffe",
+     "source": "Omega - Sigmametrie 4.0 (episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Resar Garm",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Modell „O“",
+     "source": "Omega - Alphametrie 4.0 (Episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Ayaile Kashuken",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Resar Garm"
+     ]
+    },
+    {
+     "name": "Wüstengleiter",
+     "source": "Edens Erwachen – Beerdigung (Episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Ramuh",
+     "source": "Edens Resonanz – Erstarrung",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Thadron Funkenflug",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Tehiya Isami",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Lilith Infernum",
+      "Alina Ealasaid",
+      "Brashka Schwarzfaust",
+      "Nami Nanami"
+     ]
+    },
+    {
+     "name": "Eden",
+     "source": "Edens Verheißung – Ewigkeit (episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Koritsu Shiota",
+      "Shozzu Seraphin",
+      "Riou Jazz",
+      "Youra Jazz",
+      "Nox Umbral",
+      "Ayaile Kashuken",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid",
+      "Brashka Schwarzfaust"
+     ]
+    },
+    {
+     "name": "Demi-Phönix",
+     "source": "Pandæmonium – Asphodelos – Vierter Kreis (episch)",
+     "owners": [
+      "Sorek Shadic",
+      "Mos Kadash",
+      "Yashiro Shifuji",
+      "Kami Shifuji",
+      "Aoi Kuroyuri",
+      "Loki Shimizu",
+      "Koritsu Shiota",
+      "Yue Suzuki",
+      "Lilith Infernum",
+      "Uncle Iroh",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Glutgeborene",
+     "source": "Pandæmonium – Abyssos – Achter Kreis (episch)",
+     "owners": [
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Uncle Iroh",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Megalo-Ambystoma",
+     "source": "Pandæmonium – Anabaseios – Zwölfter Kreis (episch)",
+     "owners": [
+      "Kami Shifuji"
+     ]
+    },
+    {
+     "name": "Monorad-S1",
+     "source": "Das Arkadion – Halbschwergewicht – R4 (episch)",
+     "owners": [
+      "Kami Shifuji",
+      "Koritsu Shiota",
+      "Yue Suzuki",
+      "Siresta Raingard",
+      "Alina Ealasaid"
+     ]
+    },
+    {
+     "name": "Luftraser C9",
+     "source": "Das Arkadion – Schwergewicht – R4 (episch)",
+     "owners": [
+      "Yue Suzuki"
+     ]
+    },
+    {
+     "name": "Lowrider T1RANN",
+     "source": "Das Arkadion – Superschwergewicht – R4 (episch)",
+     "owners": [
+      "Kami Shifuji",
+      "Alina Ealasaid"
+     ]
+    }
+   ]
+  }
+ ]
+}
