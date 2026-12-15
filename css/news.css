@@ -93,3 +93,51 @@ body.lb-open{overflow:hidden}
 .nc-go{margin-top:.8rem;display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.92rem;color:var(--pink-soft)}
 .nc-go .lock{font-size:.9rem;padding:.12rem .55rem;border-radius:999px;border:1px solid rgba(232,199,138,.4);color:var(--gold);font-weight:500}
 @media (max-width:760px){ .news-cards{grid-template-columns:1fr} .news-card{padding:1.8rem 1.4rem 1.6rem} .nc-title{font-size:1.8rem} }
+
+
+/* ===== Rote-Rabe-Archiv ===== */
+.rabe-toc{border:1px solid var(--line);border-radius:var(--radius);background:rgba(21,12,36,.75);padding:1.1rem 1.3rem}
+.toc-label{margin:0 0 .6rem;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.4rem}
+.toc-list a{display:flex;align-items:center;gap:.7rem;padding:.45rem .6rem;border-radius:10px;text-decoration:none;color:var(--text);transition:background .2s}
+.toc-list a:hover{background:rgba(224,40,60,.12);color:var(--text)}
+.toc-num{flex:none;width:2.2rem;height:2.2rem;display:grid;place-items:center;border-radius:50%;font:800 .95rem var(--serif);color:#fff;background:linear-gradient(135deg,var(--red),var(--red-deep));box-shadow:0 0 12px -2px rgba(224,40,60,.6)}
+.toc-special .toc-num{background:linear-gradient(135deg,#e8c78a,#b8892e);color:#2a1745}
+.toc-title{font-size:.9rem;line-height:1.35;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.issue-head{display:flex;gap:1.1rem;align-items:center}
+.issue-badge{flex:none;width:68px;height:68px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,var(--red),var(--red-deep));box-shadow:0 8px 24px -8px rgba(224,40,60,.8);color:#fff}
+.issue-badge.special{background:linear-gradient(145deg,#e8c78a,#a87a22);color:#2a1745}
+.ib-label{font:600 .62rem var(--sans);letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.ib-num{font:800 1.75rem/1 var(--serif)}
+.issue-titles{min-width:0}
+.issue-head h3{display:flex;flex-direction:column;gap:.1rem}
+.issue-title{font:700 1.45rem var(--serif);color:var(--pink-soft)}
+.issue-headline{font:500 1.02rem/1.4 var(--serif);color:var(--text);opacity:.9}
+.issue-special{border-top-color:var(--gold)}
+.badge-special{font:700 .72rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#2a1745;background:var(--gold);padding:.15rem .6rem;border-radius:999px}
+.post-pages{color:var(--muted)}
+.issue-pages{display:grid;gap:12px;padding:0 12px 12px;background:transparent}
+.issue-pages.pages-2{grid-template-columns:1fr 1fr}
+.issue-pages.pages-1{grid-template-columns:minmax(0,560px);justify-content:center}
+.issue-pages .media{border-radius:8px;overflow:hidden;background:#f5f1ea;box-shadow:0 10px 30px -14px rgba(0,0,0,.9)}
+.issue-pages .loading-media{background:linear-gradient(110deg,#1b1029 30%,#2a1840 50%,#1b1029 70%);background-size:200% 100%;min-height:0}
+.lb-count{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.lb-nav{width:40px;height:40px;padding:0;font-size:1.4rem;line-height:1}
+.lb-nav:disabled{opacity:.35;cursor:default}
+.lb-stage.lb-loading{background:radial-gradient(circle,rgba(244,167,196,.08),transparent 60%)}
+@media (max-width:760px){
+  .issue-pages.pages-2{grid-template-columns:1fr}
+  .issue-head{gap:.8rem;align-items:flex-start}
+  .issue-head .post-meta{font-size:.78rem;gap:.2rem .6rem}
+  .toc-list a{padding:.3rem .4rem}
+  .toc-num{width:1.9rem;height:1.9rem;font-size:.85rem}
+  .rabe-toc{padding:.9rem 1rem}
+  .issue-badge{width:54px;height:54px;border-radius:13px}
+  .ib-num{font-size:1.4rem}
+  .issue-title{font-size:1.2rem}
+  .issue-headline{font-size:.95rem}
+  .issue-pages{padding:0 8px 8px;gap:8px}
+  .lb-bar{gap:.35rem;padding:.5rem .6rem}
+  .lb-count{display:none}
+  .lb-btn{padding:.35rem .7rem}
+}
