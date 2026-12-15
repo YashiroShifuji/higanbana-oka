@@ -141,3 +141,25 @@ body.lb-open{overflow:hidden}
   .lb-count{display:none}
   .lb-btn{padding:.35rem .7rem}
 }
+
+
+/* ===== Die Tagebücher der Lalathekerin ===== */
+.tagebuch-section .kicker{color:var(--gold)}
+#tagebuch-title{color:#f1d9a6}
+#tagebuch-sub{font-style:italic}
+.diary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;max-width:980px;margin:0 auto;align-items:start}
+.diary-card{border-radius:var(--radius);border:1px solid rgba(232,199,138,.32);border-top:3px solid var(--gold);overflow:hidden;
+  background:radial-gradient(circle at 50% 0,rgba(232,199,138,.12),transparent 55%),rgba(21,12,36,.8);box-shadow:0 20px 50px -30px rgba(0,0,0,.8)}
+.diary-head{padding:1.2rem 1.4rem .9rem;text-align:center}
+.diary-label{margin:0 0 .25rem;font:700 .74rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.diary-head h3{margin:0;font:700 1.35rem/1.35 var(--serif);color:#f1d9a6}
+.diary-pages{display:grid;gap:10px;padding:0 12px 12px}
+.diary-pages .media{border-radius:8px;overflow:hidden;background:#2a1d12;box-shadow:0 10px 30px -14px rgba(0,0,0,.9);border:1px solid rgba(232,199,138,.35)}
+.diary-pages .loading-media{background:linear-gradient(110deg,#1f150d 30%,#33241a 50%,#1f150d 70%);background-size:200% 100%;min-height:0}
+.diary-pages .zoom-hint{border-color:rgba(232,199,138,.5)}
+@media (max-width:760px){
+  .diary-grid{grid-template-columns:1fr;gap:1.4rem}
+  .diary-head{padding:1rem 1rem .8rem}
+  .diary-head h3{font-size:1.15rem}
+  .diary-pages{padding:0 8px 8px}
+}

@@ -159,9 +159,9 @@
 
   var gallery = [];   // alle Bilder der Seite in Lesereihenfolge (für Weiter/Zurück in der Großansicht)
 
-  function imageTile(m, caption, cls) {
+  function imageTile(m, caption, cls, group) {
     var idx = gallery.length;
-    gallery.push({ src: m.src, mime: m.mime, alt: m.alt || caption, caption: caption });
+    gallery.push({ src: m.src, mime: m.mime, alt: m.alt || caption, caption: caption, group: group || "archiv" });
     var holder = el("div", { class: "media media-image loading-media " + (cls || "") });
     var btn = el("button", { type: "button", class: "media-zoom", "aria-label": "Vergrößern: " + (m.alt || caption) });
     var img = el("img", { alt: m.alt || caption, decoding: "async" });
@@ -264,6 +264,37 @@
     });
   }
 
+  /* Die Tagebücher der Lalathekerin: Einträge aus data.tagebuch.entries (Reihenfolge = Anzeige- und Blätterreihenfolge).
+     Neue Einträge werden nur in der Quelle content.json ergänzt (siehe dort "_hinweis_tagebuch"), hier ist nichts zu ändern. */
+  function renderTagebuch(tb) {
+    tb = tb || {};
+    var list = Array.isArray(tb) ? tb : (tb.entries || []);
+    var host = document.getElementById("tagebuch-posts");
+    if (tb.title) document.getElementById("tagebuch-title").textContent = tb.title;
+    if (tb.subtitle) document.getElementById("tagebuch-sub").textContent = tb.subtitle;
+    host.textContent = "";
+    if (!list.length) { host.appendChild(el("p", { class: "loading", text: "Hier gibt es noch nichts zu sehen." })); return; }
+    list.forEach(function (p, idx) {
+      var label = p.label || "";
+      var title = p.title || label;
+      var art = el("article", { class: "diary-card", id: "tagebuch-" + (p.id || idx), "aria-labelledby": "tagebuch-h-" + (p.id || idx) }, [
+        el("header", { class: "diary-head" }, [
+          label ? el("p", { class: "diary-label", text: label }) : null,
+          el("h3", { id: "tagebuch-h-" + (p.id || idx), text: p.title || "" })
+        ])
+      ]);
+      var media = p.media || [];
+      var grid = el("div", { class: "diary-pages" });
+      media.forEach(function (m, i) {
+        var cap = (label ? label + ": " : "") + title + (media.length > 1 ? " · Seite " + (i + 1) + "/" + media.length : "");
+        grid.appendChild(m.type === "image" ? imageTile(m, cap, "diary-page", "tagebuch") : renderMedia(m, cap));
+      });
+      art.appendChild(grid);
+      if (p.text) art.appendChild(el("p", { class: "post-text", text: p.text }));
+      host.appendChild(art);
+    });
+  }
+
   function showContent(data) {
     document.getElementById("gate").hidden = true;
     document.getElementById("content").hidden = false;
@@ -271,6 +302,7 @@
     gallery = [];
     renderNews(data.news);
     renderRabe(data.rabe);
+    renderTagebuch(data.tagebuch);
     var target = location.hash && document.getElementById(location.hash.slice(1));
     if (target) setTimeout(function () { target.scrollIntoView(); }, 50); else window.scrollTo(0, 0);
   }
@@ -285,8 +317,10 @@
     lbIndex = i;
     var g = gallery[i];
     document.getElementById("lb-title").textContent = g.caption;
-    lbCount.textContent = (i + 1) + " / " + gallery.length;
-    lbPrev.disabled = i === 0; lbNext.disabled = i === gallery.length - 1;
+    // Zähler und Blättern nur innerhalb desselben Bereichs (News/Roter Rabe bzw. Tagebücher)
+    var range = groupRange(i);
+    lbCount.textContent = (i - range[0] + 1) + " / " + (range[1] - range[0] + 1);
+    lbPrev.disabled = i === range[0]; lbNext.disabled = i === range[1];
     lbImg.alt = g.alt;
     lbImg.removeAttribute("src");
     lbStage.classList.add("lb-loading");
@@ -294,6 +328,18 @@
     lbStage.scrollTop = 0; lbStage.scrollLeft = 0;
     // Nachbarseiten schon vorbereiten
     if (gallery[i + 1]) mediaUrl(gallery[i + 1].src, gallery[i + 1].mime);
+  }
+  function groupOf(i) { return gallery[i] ? (gallery[i].group || "archiv") : null; }
+  function groupRange(i) {
+    var a = i, b = i;
+    while (a > 0 && groupOf(a - 1) === groupOf(i)) a--;
+    while (b < gallery.length - 1 && groupOf(b + 1) === groupOf(i)) b++;
+    return [a, b];
+  }
+  function stepLightbox(dir) {
+    var j = lbIndex + dir;
+    if (lbIndex < 0 || j < 0 || j >= gallery.length || groupOf(j) !== groupOf(lbIndex)) return;
+    showIndex(j);
   }
   function openLightbox(i) {
     lastFocus = document.activeElement;
@@ -306,15 +352,15 @@
   function setZoom(on) { lbStage.classList.toggle("zoomed", on); lbZoom.setAttribute("aria-pressed", on ? "true" : "false"); lbZoom.textContent = on ? "Einpassen" : "Zoom"; }
   lbZoom.addEventListener("click", function () { setZoom(!lbStage.classList.contains("zoomed")); });
   lbImg.addEventListener("click", function () { setZoom(!lbStage.classList.contains("zoomed")); });
-  lbPrev.addEventListener("click", function () { showIndex(lbIndex - 1); });
-  lbNext.addEventListener("click", function () { showIndex(lbIndex + 1); });
+  lbPrev.addEventListener("click", function () { stepLightbox(-1); });
+  lbNext.addEventListener("click", function () { stepLightbox(1); });
   document.getElementById("lb-close").addEventListener("click", closeLightbox);
   lbStage.addEventListener("click", function (e) { if (e.target === lbStage) closeLightbox(); });
   document.addEventListener("keydown", function (e) {
     if (lb.hidden) return;
     if (e.key === "Escape") closeLightbox();
-    else if (e.key === "ArrowRight") showIndex(lbIndex + 1);
-    else if (e.key === "ArrowLeft") showIndex(lbIndex - 1);
+    else if (e.key === "ArrowRight") stepLightbox(1);
+    else if (e.key === "ArrowLeft") stepLightbox(-1);
   });
   // Wischen am Handy (nur wenn nicht gezoomt)
   var touchX = null;
@@ -322,7 +368,7 @@
   lbStage.addEventListener("touchend", function (e) {
     if (touchX === null) return;
     var dx = e.changedTouches[0].clientX - touchX; touchX = null;
-    if (Math.abs(dx) > 60) showIndex(lbIndex + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 60) stepLightbox(dx < 0 ? 1 : -1);
   }, { passive: true });
 
   if (!window.crypto || !crypto.subtle) {

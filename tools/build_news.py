@@ -23,6 +23,8 @@ OUT = os.path.join(ROOT, "news", "data")
 MEDIA = os.path.join(OUT, "m")
 ENVELOPE = os.path.join(OUT, "content.enc")
 IMAGE_MAX = 2000              # längste Bildkante in Pixeln (Zeitungsseiten bleiben lesbar)
+IMAGE_QUALITY = 88            # WebP-Qualität für News- und Rote-Rabe-Bilder
+TAGEBUCH_QUALITY = 95         # Tagebuch-Seiten: höhere Qualität, damit die kleine Handschrift lesbar bleibt
 b64 = lambda b: base64.b64encode(b).decode()
 
 
@@ -40,8 +42,9 @@ def encrypt(key, data, aad=b""):
     return iv, AESGCM(key).encrypt(iv, data, aad or None)
 
 
-def optimise_image(path):
-    """Bild verkleinern/komprimieren -> (bytes, mime). GIFs bleiben unverändert."""
+def optimise_image(path, quality=IMAGE_QUALITY):
+    """Bild verkleinern/komprimieren -> (bytes, mime). GIFs bleiben unverändert.
+    Bilder, deren längste Kante höchstens IMAGE_MAX ist, behalten ihre Originalauflösung."""
     from PIL import Image
     if path.lower().endswith(".gif"):
         return open(path, "rb").read(), "image/gif"
@@ -49,9 +52,9 @@ def optimise_image(path):
     im.thumbnail((IMAGE_MAX, IMAGE_MAX), Image.LANCZOS)
     buf = io.BytesIO()
     if im.mode in ("RGBA", "LA", "P"):
-        im.convert("RGBA").save(buf, "WEBP", quality=88, method=6)
+        im.convert("RGBA").save(buf, "WEBP", quality=quality, method=6)
     else:
-        im.convert("RGB").save(buf, "WEBP", quality=88, method=6)
+        im.convert("RGB").save(buf, "WEBP", quality=quality, method=6)
     return buf.getvalue(), "image/webp"
 
 
@@ -86,7 +89,7 @@ def main():
 
     used = set()
 
-    def handle_media(item):
+    def handle_media(item, quality=IMAGE_QUALITY):
         t = item.get("type")
         if t == "youtube":
             if not re.fullmatch(r"[A-Za-z0-9_-]{6,20}", item.get("id", "")):
@@ -98,7 +101,7 @@ def main():
         if not os.path.exists(path):
             die(f"Datei fehlt: {path}")
         if t == "image":
-            data, mime = optimise_image(path)
+            data, mime = optimise_image(path, quality)
         else:
             data = open(path, "rb").read()
             mime = mimetypes.guess_type(path)[0] or "video/mp4"
@@ -116,15 +119,27 @@ def main():
             w, h = Image.open(io.BytesIO(data)).size
             out.update(width=w, height=h)
         if item.get("poster"):
-            out["poster"] = handle_media({"type": "image", "file": item["poster"]})["src"]
+            out["poster"] = handle_media({"type": "image", "file": item["poster"]}, quality)["src"]
         return out
 
-    payload = {"news": [], "rabe": []}
+    payload = {"news": [], "rabe": [], "tagebuch": {"entries": []}}
     for section in ("news", "rabe"):
         for post in content.get(section, []):
             p = {k: v for k, v in post.items() if k != "media" and v is not None}
             p["media"] = [handle_media(m) for m in post.get("media", [])]
             payload[section].append(p)
+
+    # Die Tagebücher der Lalathekerin: Titel, Untertitel und die Eintragsliste aus content.json.
+    # Neuen Eintrag hinzufügen: siehe "_hinweis_tagebuch" in content.json (Quelle außerhalb des Repos).
+    tb = content.get("tagebuch") or {}
+    if isinstance(tb, list):          # auch eine reine Eintragsliste wird akzeptiert
+        tb = {"entries": tb}
+    payload["tagebuch"] = {k: v for k, v in tb.items() if k != "entries" and v is not None}
+    payload["tagebuch"]["entries"] = []
+    for post in tb.get("entries", []):
+        p = {k: v for k, v in post.items() if k != "media" and v is not None}
+        p["media"] = [handle_media(m, TAGEBUCH_QUALITY) for m in post.get("media", [])]
+        payload["tagebuch"]["entries"].append(p)
 
     plain = json.dumps(payload, ensure_ascii=False).encode()
     iv, ct = encrypt(key, plain)
@@ -135,8 +150,9 @@ def main():
     for fn in os.listdir(MEDIA):
         if fn not in used:
             os.remove(os.path.join(MEDIA, fn)); removed += 1
-    n_media = sum(len(p["media"]) for s in payload.values() for p in s)
-    print(f"Fertig: {len(payload['news'])} News, {len(payload['rabe'])} Rote-Rabe-Ausgaben, {n_media} Medien"
+    n_tb = len(payload["tagebuch"]["entries"])
+    n_media = sum(len(p["media"]) for s in ("news", "rabe") for p in payload[s]) + sum(len(p["media"]) for p in payload["tagebuch"]["entries"])
+    print(f"Fertig: {len(payload['news'])} News, {len(payload['rabe'])} Rote-Rabe-Ausgaben, {n_tb} Tagebuch-Einträge, {n_media} Medien"
           f" verschlüsselt ({removed} alte Mediendateien entfernt).")
 
 
