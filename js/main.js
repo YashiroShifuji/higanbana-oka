@@ -267,8 +267,7 @@
   if (!brand) return;
   brand.addEventListener("click", function (e) {
     e.preventDefault();
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
   });
 })();
