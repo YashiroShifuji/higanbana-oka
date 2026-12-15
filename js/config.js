@@ -8,5 +8,5 @@ window.HIGANBANA_CONFIG = {
 
   // FC-Banner für den Hero-Bereich, z. B. "assets/banner.jpg".
   // Leer lassen = Seite nutzt den gezeichneten Nachthimmel.
-  BANNER_URL: ""
+  BANNER_URL: ""  // Banner ist jetzt direkt im HTML eingebaut (assets/banner.jpg)
 };

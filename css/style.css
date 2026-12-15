@@ -292,3 +292,12 @@ a:hover{color:var(--pink-soft)}
   .r-name{min-width:0}
   .legend{justify-content:flex-start}
 }
+
+/* ---------- FC-Banner im Hero ---------- */
+.hero.with-banner{min-height:auto;padding:2.5rem 0 4.5rem}
+.hero.with-banner .hero-content{max-width:1240px}
+.hero-banner-img{display:block;width:100%;height:auto;margin:0 auto 2rem;border-radius:18px;border:1px solid rgba(244,167,196,.22);box-shadow:0 0 0 1px rgba(224,40,60,.15),0 20px 60px rgba(0,0,0,.6),0 0 80px rgba(224,40,60,.18)}
+.hero.with-banner .hero-crest,.hero.with-banner .eyebrow,.hero.with-banner .motto,.hero.with-banner .hero-moon,.hero.with-banner .hero-kanji{display:none}
+.hero.with-banner h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero.with-banner .slogan{max-width:720px;margin-left:auto;margin-right:auto}
+@media (max-width:640px){.hero.with-banner{padding:1.2rem 0 3.5rem}.hero-banner-img{border-radius:10px;margin-bottom:1.4rem}}
