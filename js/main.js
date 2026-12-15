@@ -260,3 +260,15 @@
     wrap.appendChild(table);
   }
 })();
+
+/* ---------- Logo oben links: zurück ganz nach oben ---------- */
+(function () {
+  var brand = document.querySelector('.nav .brand[href="#top"]');
+  if (!brand) return;
+  brand.addEventListener("click", function (e) {
+    e.preventDefault();
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+  });
+})();
