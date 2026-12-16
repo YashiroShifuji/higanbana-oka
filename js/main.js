@@ -4,7 +4,7 @@
   var RANKS = [
     { key: "Shinzui", desc: "FC-Leitung", cls: "lead-group" },
     { key: "Kensei", desc: "Stellvertretung", cls: "lead-group" },
-    { key: "Tsukikage", desc: "Stellvertretung", cls: "lead-group" },
+    { key: "Tsukikage", desc: "FC-Leitung", cls: "lead-group" },
     { key: "Hanabira", desc: "Feste Mitglieder", cls: "" },
     { key: "Wakaba", desc: "Neu dabei – Probezeit", cls: "" },
     { key: "Yokai", desc: "Twinks", cls: "dim" },
