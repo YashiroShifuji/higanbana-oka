@@ -160,10 +160,10 @@ a:hover{color:var(--pink-soft)}
 .rules p{margin:0;color:var(--muted);position:relative}
 
 /* Leitung */
-.leaders{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.leaders{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
 .leader{display:flex;flex-direction:column;gap:.3rem;padding:1.5rem 1.6rem;border-radius:var(--radius);text-decoration:none;color:var(--text);border:1px solid var(--line);background:rgba(21,12,36,.75);transition:.25s}
 .leader:hover{color:var(--text);border-color:rgba(244,167,196,.5);transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(244,167,196,.5)}
-.leader-main{grid-column:1/-1;align-items:center;text-align:center;padding:2.2rem;background:radial-gradient(circle at 50% 0,rgba(224,40,60,.25),rgba(21,12,36,.85) 70%);border-color:rgba(224,40,60,.45)}
+.leader-main{align-items:center;text-align:center;padding:2.2rem;background:radial-gradient(circle at 50% 0,rgba(224,40,60,.25),rgba(21,12,36,.85) 70%);border-color:rgba(224,40,60,.45)}
 .leader-rank{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .leader-name{font:700 1.5rem var(--serif)}
 .leader-main .leader-name{font:400 2.3rem var(--display);color:var(--pink-soft)}
@@ -278,6 +278,8 @@ a:hover{color:var(--pink-soft)}
   .values{grid-template-columns:repeat(2,1fr)}
   .values li:last-child{grid-column:1/-1;aspect-ratio:auto;padding:1.6rem}
   .rules,.leaders{grid-template-columns:1fr}
+  .leader-main{padding:1.6rem 0.8rem}
+  .leader-main .leader-name{font-size:1.85rem}
   .fact-grid{grid-template-columns:1fr}
   .panel{padding:1.6rem}
   .hero-kanji{display:none}
