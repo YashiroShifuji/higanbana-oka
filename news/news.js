@@ -169,7 +169,8 @@
     btn.appendChild(img);
     btn.appendChild(el("span", { class: "zoom-hint", "aria-hidden": "true", text: "⤢ Vergrößern" }));
     holder.appendChild(btn);
-    btn.addEventListener("click", function () { openLightbox(idx); });
+    btn._g = gallery[idx];   // Galerie-Eintrag merken, damit die Reihenfolge später umsortiert werden kann
+    btn.addEventListener("click", function () { openLightbox(gallery.indexOf(btn._g)); });
     whenNear(holder, function () {
       mediaUrl(m.src, m.mime).then(function (url) {
         img.onload = function () { holder.classList.remove("loading-media"); holder.style.aspectRatio = ""; };
@@ -264,8 +265,46 @@
     });
   }
 
-  /* Die Tagebücher der Lalathekerin: Einträge aus data.tagebuch.entries (Reihenfolge = Anzeige- und Blätterreihenfolge).
-     Neue Einträge werden nur in der Quelle content.json ergänzt (siehe dort "_hinweis_tagebuch"), hier ist nichts zu ändern. */
+  /* Die Tagebücher der Lalathekerin: Einträge aus data.tagebuch.entries.
+     Die Liste in der Quelle ist chronologisch (neue Einträge werden am Ende angehängt, siehe "_hinweis_tagebuch").
+     Anzeige (Wunsch von Yashiro): zwei Spalten – links die Buchformen (aufgeschlagenes Buch: Kapitel, Zusatzseiten,
+     Sondereinträge im Querformat), rechts die Zwischeneinträge (Einzelblatt/Hochformat).
+     In beiden Spalten steht der neueste Eintrag oben, die älteren darunter.
+     Zuordnung eines Eintrags:
+       1) Feld "form" ("buch" oder "zwischen"), falls in der Quelle gesetzt
+       2) Bezeichnung/ID enthält "Zwischeneintrag" -> rechts; "Kapitel", "Zusatzseite", "Sondereintrag" -> links
+       3) sonst nach Bildformat: Hochformat -> rechts, Querformat -> links */
+  function diaryForm(p) {
+    var f = String(p.form || "").toLowerCase();
+    if (f === "buch" || f === "zwischen") return f;
+    var key = ((p.id || "") + " " + (p.label || "")).toLowerCase();
+    if (key.indexOf("zwischeneintrag") >= 0) return "zwischen";
+    if (/kapitel|zusatzseite|sondereintrag/.test(key)) return "buch";
+    var media = p.media || [];
+    for (var i = 0; i < media.length; i++) {
+      if (media[i].width && media[i].height) return media[i].height > media[i].width ? "zwischen" : "buch";
+    }
+    return "buch";
+  }
+  function diaryCard(p, idx) {
+    var label = p.label || "";
+    var title = p.title || label;
+    var art = el("article", { class: "diary-card", id: "tagebuch-" + (p.id || idx), "aria-labelledby": "tagebuch-h-" + (p.id || idx) }, [
+      el("header", { class: "diary-head" }, [
+        label ? el("p", { class: "diary-label", text: label }) : null,
+        el("h3", { id: "tagebuch-h-" + (p.id || idx), text: p.title || "" })
+      ])
+    ]);
+    var media = p.media || [];
+    var grid = el("div", { class: "diary-pages" });
+    media.forEach(function (m, i) {
+      var cap = (label ? label + ": " : "") + title + (media.length > 1 ? " · Seite " + (i + 1) + "/" + media.length : "");
+      grid.appendChild(m.type === "image" ? imageTile(m, cap, "diary-page", "tagebuch") : renderMedia(m, cap));
+    });
+    art.appendChild(grid);
+    if (p.text) art.appendChild(el("p", { class: "post-text", text: p.text }));
+    return art;
+  }
   function renderTagebuch(tb) {
     tb = tb || {};
     var list = Array.isArray(tb) ? tb : (tb.entries || []);
@@ -274,27 +313,37 @@
     if (tb.subtitle) document.getElementById("tagebuch-sub").textContent = tb.subtitle;
     host.textContent = "";
     if (!list.length) { host.appendChild(el("p", { class: "loading", text: "Hier gibt es noch nichts zu sehen." })); return; }
-    list.forEach(function (p, idx) {
-      var label = p.label || "";
-      var title = p.title || label;
-      var art = el("article", { class: "diary-card", id: "tagebuch-" + (p.id || idx), "aria-labelledby": "tagebuch-h-" + (p.id || idx) }, [
-        el("header", { class: "diary-head" }, [
-          label ? el("p", { class: "diary-label", text: label }) : null,
-          el("h3", { id: "tagebuch-h-" + (p.id || idx), text: p.title || "" })
-        ])
-      ]);
-      var media = p.media || [];
-      var grid = el("div", { class: "diary-pages" });
-      media.forEach(function (m, i) {
-        var cap = (label ? label + ": " : "") + title + (media.length > 1 ? " · Seite " + (i + 1) + "/" + media.length : "");
-        grid.appendChild(m.type === "image" ? imageTile(m, cap, "diary-page", "tagebuch") : renderMedia(m, cap));
-      });
-      art.appendChild(grid);
-      if (p.text) art.appendChild(el("p", { class: "post-text", text: p.text }));
-      host.appendChild(art);
+    // neueste zuerst: Quelle ist chronologisch (älteste zuerst) -> umdrehen; hat jeder Eintrag ein Datum, nach Datum absteigend
+    var ordered = list.map(function (p, i) { return { p: p, i: i }; });
+    var allDated = list.every(function (p) { return p.date && !isNaN(Date.parse(p.date)); });
+    ordered.sort(function (a, b) {
+      if (allDated) { var d = Date.parse(b.p.date) - Date.parse(a.p.date); if (d) return d; }
+      return b.i - a.i;
     });
+    var cols = [
+      { form: "buch", title: "Buchformen", items: [] },
+      { form: "zwischen", title: "Zwischeneinträge", items: [] }
+    ];
+    ordered.forEach(function (o) { cols[diaryForm(o.p) === "zwischen" ? 1 : 0].items.push(o); });
+    var galleryStart = gallery.length;
+    cols.forEach(function (c) {
+      var col = el("div", { class: "diary-col diary-col-" + c.form, role: "group", "aria-labelledby": "tagebuch-col-" + c.form }, [
+        el("h3", { class: "diary-col-title", id: "tagebuch-col-" + c.form, text: c.title })
+      ]);
+      c.items.forEach(function (o) { col.appendChild(diaryCard(o.p, o.i)); });
+      host.appendChild(col);
+    });
+    // Blätterreihenfolge in der Großansicht bleibt die Reihenfolge der Quelle (unabhängig von der Spalten-Anzeige)
+    var added = gallery.splice(galleryStart);
+    var pos = {};
+    list.forEach(function (p, i) { (p.media || []).forEach(function (m) { if (m.src && !(m.src in pos)) pos[m.src] = i; }); });
+    added.forEach(function (g, k) { g._k = k; });
+    added.sort(function (a, b) {
+      var d = (a.src in pos ? pos[a.src] : 0) - (b.src in pos ? pos[b.src] : 0);
+      return d || (a._k - b._k);
+    });
+    added.forEach(function (g) { delete g._k; gallery.push(g); });
   }
-
   /* ---------- Reiter (FC-News | Der Rote Rabe | Die Tagebücher der Lalathekerin) ---------- */
   var TABS = ["news", "rabe", "tagebuch"];
   var currentTab = null;
